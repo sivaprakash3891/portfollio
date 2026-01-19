@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sivaprakash M | Cyber Security Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Sivaprakash M, a Cyber Security specialist and Computer Science student.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Canvas for Animation -->
+    <canvas id="cyber-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">SIVA<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact" class="btn-contact">Contact Me</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="badge">CYBER SECURITY EXPERT</div>
+            <h1>Hello, I'm <br> <span class="highlight">Sivaprakash M</span></h1>
+            <p>B.Sc Computer Science with Cyber Security Student <br> at Dr. N.G.P Arts and Science College.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+
+            <div class="stats-row">
+                <div class="stat">
+                    <span class="number">10+</span>
+                    <span class="label">Projects</span>
+                </div>
+                <div class="stat">
+                    <span class="number">100%</span>
+                    <span class="label">Secure</span>
+                </div>
+                <!-- Add more stats if needed -->
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <!-- Abstract 3D shape representation container -->
+            <div class="scanner-container">
+                <div class="scanner-line"></div>
+                <div class="shield-icon"><i class="fas fa-shield-alt"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-card glass">
+                    <h3>Who am I?</h3>
+                    <p>I am a passionate Computer Science student specializing in Cyber Security. My goal is to build
+                        secure digital environments and protect systems from vulnerabilities. I am currently studying at
+                        Dr. N.G.P Arts and Science College, honing my skills in ethical hacking, network defense, and
+                        secure coding.</p>
+                </div>
+                <div class="education-card glass">
+                    <h3>Education</h3>
+                    <div class="edu-item">
+                        <h4>B.Sc Computer Science with Cyber Security</h4>
+                        <p>Dr. N.G.P Arts and Science College</p>
+                        <span class="year">Present</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Technical Arsenal</h2>
+            <div class="skills-grid">
+                <!-- Skill Items (Placeholders until user provides details) -->
+                <div class="skill-card glass" style="--delay: 1">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card glass" style="--delay: 2">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>Networking</h3>
+                </div>
+                <div class="skill-card glass" style="--delay: 3">
+                    <i class="fas fa-user-secret"></i>
+                    <h3>Ethical Hacking</h3>
+                </div>
+                <div class="skill-card glass" style="--delay: 4">
+                    <i class="fas fa-database"></i>
+                    <h3>SQL</h3>
+                </div>
+                <div class="skill-card glass" style="--delay: 5">
+                    <i class="fab fa-html5"></i>
+                    <h3>Web Security</h3>
+                </div>
+                <div class="skill-card glass" style="--delay: 6">
+                    <i class="fas fa-terminal"></i>
+                    <h3>Linux</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card glass">
+                    <div class="project-content">
+                        <h3>Network Vulnerability Scanner</h3>
+                        <p>A Python-based tool to scan local networks for open ports and potential vulnerabilities.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Nmap</span>
+                            <span>Security</span>
+                        </div>
+                        <a href="#" class="btn-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass">
+                    <div class="project-content">
+                        <h3>Keylogger Detector</h3>
+                        <p>A system designed to detect and block unauthorized keylogging activities on a host machine.
+                        </p>
+                        <div class="tags">
+                            <span>C++</span>
+                            <span>Forensics</span>
+                            <span>Defense</span>
+                        </div>
+                        <a href="#" class="btn-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass">
+                    <div class="project-content">
+                        <h3>Secure Chat Application</h3>
+                        <p>End-to-end encrypted messaging application ensuring user privacy and data integrity.</p>
+                        <div class="tags">
+                            <span>Cryptography</span>
+                            <span>Java</span>
+                            <span>Socket</span>
+                        </div>
+                        <a href="#" class="btn-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper glass">
+                <form class="contact-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea placeholder="Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Let's Secure the Future</h3>
+                    <p>Open for internships, freelance projects, and collaboration.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Sivaprakash M. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
